@@ -1,0 +1,19 @@
+# プログラム演習
+
+## 第１ターム
+- [[1st-term-1st-week]] - Unity 上で C# を実行する
+
+## 第２ターム
+## 第３ターム
+## 第４ターム
+
+## 関連ページ
+- [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
+- [paiza ラーニング プログラミングスキルチェック]()
+- [C#（言語）のカリキュラム](https://github.com/dsuz/csharp-2022/wiki)
+- [Unity（ゲーム制作Ⅰ）のカリキュラム](https://github.com/dsuz/unity-game-dev1-1st-term-2022/wiki)
+- [昨年度のカリキュラム](https://github.com/dsuz/programming-exercise-2021/wiki)
+
+## 参考資料
+- 書籍
+  - 独習C# 新版
