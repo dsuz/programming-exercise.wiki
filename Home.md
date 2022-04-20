@@ -9,7 +9,8 @@
 
 ## 関連ページ
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
-- [paiza ラーニング プログラミングスキルチェック]()
+- [paiza ラーニング レベルアップ問題集](https://paiza.jp/works/mondai)
+- [paiza ラーニング プログラミングスキルチェック](https://paiza.jp/challenges)
 - [C#（言語）のカリキュラム](https://github.com/dsuz/csharp-2022/wiki)
 - [Unity（ゲーム制作Ⅰ）のカリキュラム](https://github.com/dsuz/unity-game-dev1-1st-term-2022/wiki)
 - [昨年度のカリキュラム](https://github.com/dsuz/programming-exercise-2021/wiki)
