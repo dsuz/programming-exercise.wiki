@@ -1,7 +1,7 @@
 # C# プログラミング演習
 
 ## 第１ターム
-- [[1st-term-1st-week]] - Unity 上で C# を実行する
+- [[1st-term-2nd-week]] - Unity 上で C# を実行する
 
 ## 第２ターム
 ## 第３ターム
