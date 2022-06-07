@@ -5,7 +5,7 @@
 - [[1st-term-3rd-week]] - 弾を発射する 2D プラットフォーマーゲーム - コンポーネントの取得と操作、プレハブからの GameObject の生成
 - [[1st-term-4th-week]] - 砲台を操作して岩を破壊するゲーム - タイマー処理により「待つ」、GameObject の「向き」を制御する、マウスカーソルの位置を取得する、GameObject を破棄する
 - [[1st-term-5th-week]] - フラッピーバードのように鳥が羽ばたくゲーム - バグ・エラーの原因を突き止めて修正する
-- [[1st-term-6th-week]] - 巡回 (patrol) と raycast
+- [[1st-term-6th-week]] - 巡回 (patrol) と Linecast
 
 ## 第２ターム
 ## 第３ターム
