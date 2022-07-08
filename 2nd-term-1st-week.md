@@ -83,7 +83,7 @@ StopWatchByCoroutine シーンでは、コルーチンを使ってストップ�
 
 # Invoke() 関数
 
-[Invoke() 関数](https://docs.unity3d.com/ja/2018.4/ScriptReference/MonoBehaviour.Invoke.html)を使うと、指定した秒数後に指定した関数を実行できる（遅延実行）。しかし、この関数は関数名を string 型で指定するため、できるだけ使わないこと。短期間で作らなければならないその場限りのものであれば、やむを得ず使ってもよい。
+[Invoke() 関数](https://docs.unity3d.com/ja/2018.4/ScriptReference/MonoBehaviour.Invoke.html)を使うと、指定した秒数後に指定した関数を実行できる（遅延実行）。この関数は関数名を string 型で指定するが、nameof 関数を使い、文字列で直接指定しないこと。（参照が検出できなくなるため）
 
 なお、[Destroy() 関数](https://docs.unity3d.com/ja/2018.4/ScriptReference/Object.Destroy.html)も第２引数に秒数を指定することで、指定した秒数後にオブジェクトを破棄することができる。
 
