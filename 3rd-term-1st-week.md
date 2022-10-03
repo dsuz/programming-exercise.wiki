@@ -19,5 +19,7 @@
    - 発表する: 1問につき10点
 
 # 次回予告
-
-[Cランクレベルアップメニュー](https://paiza.jp/works/mondai/c_rank_level_up_problems/problem_index?language_uid=c-sharp) の「forループ」「ソート」について解き方の発表をします。
+以下の問題について解き方の発表をします。
+1. [Cランクレベルアップメニュー](https://paiza.jp/works/mondai/c_rank_level_up_problems/problem_index?language_uid=c-sharp) の「辞書」（Ｃランク４問）
+1. [Cランクレベルアップメニュー](https://paiza.jp/works/mondai/c_rank_level_up_problems/problem_index?language_uid=c-sharp) の「シミュレーション」（Ｃランク３問）
+1. [条件分岐メニュー](https://paiza.jp/works/mondai/conditions_branch/problem_index?language_uid=c-sharp) の「FizzBuzz」（Ｄランク４問、Ｃランク１問）
