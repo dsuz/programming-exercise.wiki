@@ -21,6 +21,12 @@
 1. [paizaの森練習問題コンテスト過去問題1](https://paiza.jp/works/mondai/forest_contest_001/problem_index?language_uid=c-sharp) の問題すべて（Ｄランク３問、Cランク１問）
 2. [配列活用メニュー](https://paiza.jp/works/mondai/array_utilization_primer/problem_index?language_uid=c-sharp) の「【配列に対しての複雑な処理】集団行動」（Cランク７問）
 
+# 特別授業期間中の課題
+1. paiza の [プログラミングスキルチェック](https://paiza.jp/challenges) からＤランクの問題を解答時間３分以内で10問正答し、受験結果の URL を Slack で送る
+1. 同じくＣランクの問題を解答時間15分以内で３問正答し、受験結果の URL を slack で送る
+
+（※）いつ解答したものでも構いません。
+
 ## 備考
 
 入力例に対する実行結果が Visual Studio では確認しづらい場合は [paiza.io](https://paiza.io/) を使うとよいでしょう。
