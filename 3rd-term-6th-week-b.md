@@ -22,7 +22,7 @@
 2. [配列活用メニュー](https://paiza.jp/works/mondai/array_utilization_primer/problem_index?language_uid=c-sharp) の「【配列に対しての複雑な処理】集団行動」（Cランク７問）
 
 # 特別授業期間中の課題
-1. paiza の [プログラミングスキルチェック](https://paiza.jp/challenges) からＤランクの問題について、解答時間３分以内で正答した問題の受験結果の URL を 10個 Slack で送る
+1. paiza の [プログラミングスキルチェック](https://paiza.jp/challenges) からＤランクの問題について、解答時間３分以内で正答した問題の受験結果 URL を 10個 Slack で送る
 1. 同じくＣランクの問題を解答時間15分以内で３問正答し、受験結果の URL を slack で送る
 
 （※）いつ解答したものでも構いません。
