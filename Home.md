@@ -24,6 +24,7 @@
 - [[3rd-term-5th-week]] - 一般プログラミング問題
 - [[3rd-term-5th-week-b]] - 一般プログラミング問題
 - [[3rd-term-6th-week]] - 一般プログラミング問題
+- [[3rd-term-6th-week-b]] - 一般プログラミング問題
 
 ## 第４ターム
 
