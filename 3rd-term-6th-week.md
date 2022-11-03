@@ -21,6 +21,7 @@
 1. [STEINS;GATE 問題セット](https://paiza.jp/works/mondai/steinsgate/problem_index?language_uid=c-sharp) の「例外処理のタブーサーチ」（Ｄランク２問、Cランク２問、Bランク１問）（※２）
 
 （※１）STEP 7, 8 は発表対象としません
+
 （※２）STEP 1 は発表対象としません
 
 # 特別授業期間中の課題
