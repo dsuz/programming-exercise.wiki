@@ -17,14 +17,11 @@
 
 # 次回予告
 以下の問題について解き方の発表をします。
-1. [paizaの森練習問題コンテスト過去問題1](https://paiza.jp/works/mondai/forest_contest_001/problem_index?language_uid=c-sharp) の問題すべて（Ｄランク３問、Cランク１問）
-2. [配列活用メニュー](https://paiza.jp/works/mondai/array_utilization_primer/problem_index?language_uid=c-sharp) の「【配列に対しての複雑な処理】集団行動」（Cランク７問）
+1. [条件分岐メニュー](https://paiza.jp/works/mondai/conditions_branch/problem_index?language_uid=c-sharp) の「積の最小化」（Ｄランク１問、Cランク８問）（※１）
+
+（※１）STEP 7, 8 は発表対象としません
 
 # 特別授業期間中の課題
 1. paiza の [プログラミングスキルチェック](https://paiza.jp/challenges) からＣランクの問題について、5 問正答する。ただし、解答時間15分以内で正答すること。
 
 （※）いつ解答したものでも構いません。
-
-## 備考
-
-入力例に対する実行結果が Visual Studio では確認しづらい場合は [paiza.io](https://paiza.io/) を使うとよいでしょう。
