@@ -22,8 +22,6 @@
 2. [配列活用メニュー](https://paiza.jp/works/mondai/array_utilization_primer/problem_index?language_uid=c-sharp) の「【配列を参照する操作】全ての要素に対する操作」（Ｄランク８問）（※２）
 3. [paizaの森練習問題コンテスト過去問題2](https://paiza.jp/works/mondai/forest_contest_002/problem_index?language_uid=c-sharp) の問題すべて（Ｄランク３問、Ｃランク１問）
 
-## 備考
-
 （※１）発表の対象は STEP 4, FINAL のみとします
 
 （※２）STEP 4, 5 は発表の対象としません
