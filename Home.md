@@ -29,7 +29,7 @@
 ## 第４ターム
 - 4th-term-1st-week-b - 次回予告は [[3rd-term-6th-week]] の問題です
 - [[4th-term-1st-week]] - 一般プログラミング問題
-- [[4th-term-2nd-week-b]]
+- [[4th-term-2nd-week-b]] - 一般プログラミング問題
 
 ## 関連ページ
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
