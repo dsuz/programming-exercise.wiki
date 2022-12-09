@@ -21,3 +21,9 @@
 1. [Bランクレベルアップメニュー](https://paiza.jp/works/mondai/prob60/problem_index?language_uid=c-sharp) の「五目並べ」（Ｄランク２問、Cランク３問、Bランク１問）
 
 （※１）STEP 6 は発表対象としません
+
+# 年末年始の課題
+paiza の [プログラミングスキルチェック](https://paiza.jp/challenges) からCランクの問題3問で、50位以内にランクインすること。ただし、12/9 以降にランクインしたもののみとする。
+
+ランクインしたら、Slack のスレッドに URL を送ること。1問ずつ送っても構いません。
+
