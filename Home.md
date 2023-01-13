@@ -31,6 +31,7 @@
 - [[4th-term-1st-week]] - 一般プログラミング問題
 - [[4th-term-2nd-week-b]] - 一般プログラミング問題
 - [[4th-term-2nd-week]] - 一般プログラミング問題
+- [[4th-term-3rd-week-b]] - 一般プログラミング問題
 
 ## 関連ページ
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
