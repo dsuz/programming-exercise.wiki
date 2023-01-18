@@ -19,8 +19,5 @@
 以下の問題について解き方の発表をします。
 
 1. [配列活用メニュー](https://paiza.jp/works/mondai/array_utilization_primer/problem_index?language_uid=c-sharp) の「【配列への副作用を伴う操作】条件を満たす要素のみの配列作成」（Dx11）（※１）
-1. [線形探索メニュー](https://paiza.jp/works/mondai/sequence_search_problems/problem_index?language_uid=c-sharp) の「【最大最小】n 変数の最大最小 」(Dx2, Cx1) （※２）
 
 （※１）配列以外のコレクション (List, Dictionary) 及び System.Linq は使わないこと（問題の主旨が **配列の** 操作であるため）
-
-（※２）発表対象は FINAL 問題のみ
