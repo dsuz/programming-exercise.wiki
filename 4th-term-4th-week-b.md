@@ -21,6 +21,6 @@
 1. [配列活用メニュー](https://paiza.jp/works/mondai/array_utilization_primer/problem_index?language_uid=c-sharp) の「【配列への副作用を伴う操作】条件を満たす要素のみの配列作成」（Dx11）（※１）
 1. [累積和メニュー](https://paiza.jp/works/mondai/prefix_sum_problems/problem_index?language_uid=c-sharp) の「【区間の和】 区間の和 4」（Cx4）（※２）
 
-（※１）配列以外のコレクション (List, Dictionary) 及び System.Linq は使わないこと（問題の主旨が **配列の** 操作であるため）
+（※１）配列以外のコレクション (List, Dictionary 等) 及び System.Linq は使わないこと（問題の主旨が **配列の** 操作であるため）
 
 （※２）STEP1, STEP3 のみ発表対象とします
