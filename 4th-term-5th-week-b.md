@@ -18,7 +18,5 @@
 # 次回予告
 以下の問題について解き方の発表をします。
 1. [paizaの森練習問題コンテスト過去問題2](https://paiza.jp/works/mondai/forest_contest_002/problem_index?language_uid=c-sharp) の問題全て（Dx3, Cx1）
-1. [paizaの森練習問題コンテスト過去問題5](https://paiza.jp/works/mondai/forest_contest_005/problem_index?language_uid=c-sharp) の問題全て（Dx3, Cx3）（※）
+1. [paizaの森練習問題コンテスト過去問題5](https://paiza.jp/works/mondai/forest_contest_005/problem_index?language_uid=c-sharp) の問題全て（Dx3, Cx3）
 1. [Bランクレベルアップメニュー](https://paiza.jp/works/mondai/prob60/problem_index?language_uid=c-sharp) の「アルファベット探し」（Dx3, Cx1）
-
-（※）Cランク問題のみを発表の対象とします
