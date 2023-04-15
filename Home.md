@@ -16,6 +16,7 @@
 - [[2nd-term-6th-week]] - 一般プログラミング問題（Dランク速解きセット）
 - [[2nd-term-7th-week]] - 一般プログラミング問題（Cランクレベルアップメニュー）
 
+<!--
 ## 第３ターム
 - [[3rd-term-1st-week]] - 一般プログラミング問題
 - [[3rd-term-2nd-week]] - 一般プログラミング問題
@@ -37,6 +38,7 @@
 - [[4th-term-4th-week]] - 一般プログラミング問題
 - [[4th-term-5th-week]] - 一般プログラミング問題
 - [[4th-term-5th-week-b]] - 一般プログラミング問題
+-->
 
 ## 関連ページ
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
