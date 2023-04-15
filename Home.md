@@ -16,29 +16,28 @@
 - [[2nd-term-6th-week]] - 一般プログラミング問題（Dランク速解きセット）
 - [[2nd-term-7th-week]] - 一般プログラミング問題（Cランクレベルアップメニュー）
 
-[](
-## 第３ターム\
-- [[3rd-term-1st-week]] - 一般プログラミング問題\
-- [[3rd-term-2nd-week]] - 一般プログラミング問題\
-- [[3rd-term-3rd-week]] - 一般プログラミング問題\
-- [[3rd-term-4th-week]] - 一般プログラミング問題\
-- [[3rd-term-5th-week]] - 一般プログラミング問題\
-- [[3rd-term-5th-week-b]] - 一般プログラミング問題\
-- [[3rd-term-6th-week]] - 一般プログラミング問題\
-- [[3rd-term-6th-week-b]] - 一般プログラミング問題\
-\
-## 第４ターム\
-- 4th-term-1st-week-b - 次回予告は [[3rd-term-6th-week]] の問題です\
-- [[4th-term-1st-week]] - 一般プログラミング問題\
-- [[4th-term-2nd-week-b]] - 一般プログラミング問題\
-- [[4th-term-2nd-week]] - 一般プログラミング問題\
-- [[4th-term-3rd-week-b]] - 一般プログラミング問題 - 次回予告は [[4th-term-2nd-week]] の問題です\
-- [[4th-term-3rd-week]] - 一般プログラミング問題\
-- [[4th-term-4th-week-b]] - 一般プログラミング問題\
-- [[4th-term-4th-week]] - 一般プログラミング問題\
-- [[4th-term-5th-week]] - 一般プログラミング問題\
-- [[4th-term-5th-week-b]] - 一般プログラミング問題\
-)
+## 第３ターム
+- [[3rd-term-1st-week]] - 一般プログラミング問題
+- [[3rd-term-2nd-week]] - 一般プログラミング問題
+- [[3rd-term-3rd-week]] - 一般プログラミング問題
+- [[3rd-term-4th-week]] - 一般プログラミング問題
+- [[3rd-term-5th-week]] - 一般プログラミング問題
+- [[3rd-term-5th-week-b]] - 一般プログラミング問題
+- [[3rd-term-6th-week]] - 一般プログラミング問題
+- [[3rd-term-6th-week-b]] - 一般プログラミング問題
+
+## 第４ターム
+- 4th-term-1st-week-b - 次回予告は [[3rd-term-6th-week]] の問題です
+- [[4th-term-1st-week]] - 一般プログラミング問題
+- [[4th-term-2nd-week-b]] - 一般プログラミング問題
+- [[4th-term-2nd-week]] - 一般プログラミング問題
+- [[4th-term-3rd-week-b]] - 一般プログラミング問題 - 次回予告は [[4th-term-2nd-week]] の問題です
+- [[4th-term-3rd-week]] - 一般プログラミング問題
+- [[4th-term-4th-week-b]] - 一般プログラミング問題
+- [[4th-term-4th-week]] - 一般プログラミング問題
+- [[4th-term-5th-week]] - 一般プログラミング問題
+- [[4th-term-5th-week-b]] - 一般プログラミング問題
+
 ## 関連ページ
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
 - [paiza ラーニング レベルアップ問題集](https://paiza.jp/works/mondai)
