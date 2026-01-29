@@ -8,7 +8,7 @@
 
 # 解説
 
-UnityEvent（完全修飾名は UnityEngine.Events.UnityEvent）は Unity が提供している「クラス」である。これを上手に使うと、コードの量を減らし、開発効率を上げることができる。
+UnityEvent（完全修飾名は UnityEngine.Events.UnityEvent）は Unity が提供している「デリゲート」である。これを上手に使うと、コードの量を減らし、開発効率を上げることができる。
 
 Unity の UI > Button （2021 以降では UI > Legacy > Button）では、クリックした時に呼び出す GameObject と関数、引数を指定して呼び出すことができる。これは UnityEvent を使って作られている。C# スクリプト コンポーネントに UnityEvent 型のメンバ変数を宣言し、Inspector から設定できるようにする（つまり public にするか [SerializeField] 属性をつける）だけで、Button と同じように Inspector から関数を割り当てられるようになる。
 
